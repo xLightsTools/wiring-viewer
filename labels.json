@@ -1,0 +1,20 @@
+[
+ {"name":"bug","color":"d73a4a","description":"Something doesn't work as it should"},
+ {"name":"enhancement","color":"a2eeef","description":"A new idea or an improvement"},
+ {"name":"question","color":"d876e3","description":"How do I…?"},
+ {"name":"needs info","color":"fbca04","description":"We need more details to go on"},
+ {"name":"planned","color":"0e8a16","description":"We plan to do it"},
+ {"name":"in dev","color":"1d76db","description":"On the dev page to try"},
+ {"name":"released","color":"5319e7","description":"On the main page"},
+ {"name":"wontfix","color":"cfd3d7","description":"Not something we'll change"},
+ {"name":"duplicate","color":"cfd3d7","description":"Already reported"},
+ {"name":"area: wiring","color":"c5def5","description":"Ports, props, receivers"},
+ {"name":"area: helpers","color":"c5def5","description":"Notes, wires, F-Amp, Power Injection / Balance"},
+ {"name":"area: power","color":"c5def5","description":"Amps, watts, voltage drop"},
+ {"name":"area: 3d","color":"c5def5","description":"3D views"},
+ {"name":"area: printing","color":"c5def5","description":"Setup sheets and QR codes"},
+ {"name":"area: phone","color":"c5def5","description":"Phones and tablets"},
+ {"name":"area: account","color":"c5def5","description":"Sign-in, saving, sync, Manage"},
+ {"name":"area: update","color":"c5def5","description":"Update from xLights and the change review"},
+ {"name":"area: start","color":"c5def5","description":"Start screen and loading a show"}
+]

@@ -1,0 +1,99 @@
+name: Bug report
+description: Something doesn't work or looks wrong.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please **don't attach your xLights show files**: issues are public, and the files contain your controllers' IP addresses. A screenshot is the best help.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, and what went wrong.
+      placeholder: "I clicked Update from xLights and…"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      description: The clicks, in order. Skip if it's obvious.
+      placeholder: |
+        1. Turn on Power
+        2. Click port 5 on K16-Yard
+        3. …
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options:
+        - Start screen / loading my show
+        - Wiring view (ports, props, receivers)
+        - Wiring helpers (notes, wires, F-Amp, Power Injection / Balance)
+        - Power and voltage drop
+        - 3D view
+        - Printing / setup sheets
+        - Phone
+        - Account, sign-in, saving and sync
+        - Update from xLights
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Computer or phone?
+      options:
+        - Computer
+        - Phone
+        - Tablet
+        - More than one
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Safari
+        - Firefox
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: account
+    attributes:
+      label: Signed in?
+      options:
+        - Yes, with an account
+        - No, using it without an account
+    validations:
+      required: true
+  - type: dropdown
+    id: page
+    attributes:
+      label: Which page?
+      options:
+        - Main page (xlightstools.com/wiring)
+        - Dev page (index_dev.html)
+        - Not sure
+  - type: textarea
+    id: details
+    attributes:
+      label: Controller, port or prop (if it's about one)
+      placeholder: "K16-Yard, port 5, Showstopper Mini Tree-2"
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots
+      description: Drag images here.

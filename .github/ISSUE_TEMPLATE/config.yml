@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Open the Wiring Viewer
+    url: https://www.xlightstools.com/wiring/
+    about: The tool itself.
+  - name: Step-by-step walkthrough video
+    url: https://www.xlightstools.com/#wiring_step_by_step
+    about: How to set it up and use every feature.
