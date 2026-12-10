@@ -7,6 +7,8 @@ with power estimates, wiring helpers, printed setup sheets and your show on your
 
 New to it? Watch the [step-by-step walkthrough](https://www.xlightstools.com/#wiring_step_by_step).
 
+The Wiring Viewer is for personal, non-commercial use only.
+
 ## Report a problem or suggest something
 
 Go to **[Issues → New issue](../../issues/new/choose)** and pick:
