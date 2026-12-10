@@ -51,7 +51,7 @@ body:
     id: env
     attributes:
       label: Technical details
-      description: "Filled in automatically when you use the link at the bottom of the Wiring Viewer: your browser, screen, page, whether you're signed in, the controller models in your show and any recent errors. No prop names, IP addresses or account names. If it's empty, please tell us: computer or phone, which browser, and whether you're signed in."
+      description: "Filled in automatically when you use the buttons on the Wiring Viewer's start screen: your browser, screen, page, whether you're signed in, the controller models in your show and any recent errors. No prop names, IP addresses or account names. If it's empty, please tell us: computer or phone, which browser, and whether you're signed in."
   - type: textarea
     id: details
     attributes:
