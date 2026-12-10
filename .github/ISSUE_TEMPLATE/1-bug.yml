@@ -47,46 +47,11 @@ body:
         - Something else
     validations:
       required: true
-  - type: dropdown
-    id: device
+  - type: textarea
+    id: env
     attributes:
-      label: Computer or phone?
-      options:
-        - Computer
-        - Phone
-        - Tablet
-        - More than one
-    validations:
-      required: true
-  - type: dropdown
-    id: browser
-    attributes:
-      label: Browser
-      options:
-        - Chrome
-        - Edge
-        - Safari
-        - Firefox
-        - Other
-    validations:
-      required: true
-  - type: dropdown
-    id: account
-    attributes:
-      label: Signed in?
-      options:
-        - Yes, with an account
-        - No, using it without an account
-    validations:
-      required: true
-  - type: dropdown
-    id: page
-    attributes:
-      label: Which page?
-      options:
-        - Main page (xlightstools.com/wiring)
-        - Dev page (index_dev.html)
-        - Not sure
+      label: Technical details
+      description: "Filled in automatically when you use the link at the bottom of the Wiring Viewer: your browser, screen, page, whether you're signed in, the controller models in your show and any recent errors. No prop names, IP addresses or account names. If it's empty, please tell us: computer or phone, which browser, and whether you're signed in."
   - type: textarea
     id: details
     attributes:

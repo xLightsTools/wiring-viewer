@@ -16,3 +16,8 @@ body:
     id: tried
     attributes:
       label: What have you tried?
+  - type: textarea
+    id: env
+    attributes:
+      label: Technical details
+      description: Filled in automatically when you use the link at the bottom of the Wiring Viewer. No prop names, IP addresses or account names. You can leave it as is.
