@@ -38,6 +38,6 @@ for a private way to send it.
 | `area: …` | Which part of the viewer: wiring, power, printing, phone, account and sync, 3D, start screen, update from xLights |
 | `needs info` | We need more details to go on |
 | `planned` | We plan to do it |
-| `in dev` | It's on the dev page (`/wiring/index_dev.html`) to try |
+| `in dev` | It's on the dev page, might come soon to your browser |
 | `released` | It's on the main page |
 | `wontfix` | Not something we'll change, with a reason in the comments |
