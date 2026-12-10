@@ -22,7 +22,7 @@ Please search the [open issues](../../issues) first; if yours is already there, 
 ## What helps
 
 The easiest way is the **Report a problem**, **Suggest an idea** or **Ask a question** button on the Wiring Viewer's
-start screen, under "New here?". It opens the form with your browser, screen, page and any recent errors already filled in,
+start screen, under "New here?" (or in Manage once your show is open). It opens the form with your browser, screen, page and any recent errors already filled in,
 with no prop names, IP addresses or account names.
 
 - **Computer or phone**, and which browser, if you came here directly.
